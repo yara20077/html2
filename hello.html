@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Course Institute</title>
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #333;
+            font-size: 13px;
+        }
+
+        .container {
+            width: 850px;
+            margin: 0 auto;
+            padding: 20px 0;
+            position: relative;
+        }
+
+        header {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .logo-box {
+            border: 2px solid black;
+            padding: 5px 10px;
+            font-weight: bold;
+            font-size: 24px;
+            margin-right: 50px;
+        }
+
+        h1 {
+            font-size: 1.5em;
+            margin: 0;
+            flex-grow: 1;
+            text-align: center;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 30px;
+            width: 300px;
+        }
+
+        .content-area {
+            margin-top: 50px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 400px;
+            margin: 10px 0 20px 0;
+            font-size: 0.9em;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
+        
+        td a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        
+        .inquiry-section {
+            background-color: #e6e6e6; 
+            padding: 20px 30px 10px 30px;
+            margin-top: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-group label {
+            display: inline-block;
+            width: 120px; 
+            font-size: 1em;
+        }
+        
+        input[type="text"], input[type="email"], input[type="tel"], input[type="date"] {
+            padding: 3px;
+            margin: 3px 0;
+            border: 1px solid #ccc;
+            height: 15px;
+        }
+        
+        select {
+             padding: 3px;
+            margin: 3px 0;
+            border: 1px solid #ccc;
+        }
+        
+        textarea {
+            padding: 3px;
+            margin: 3px 0;
+            border: 1px solid #ccc;
+            height: 30px;
+            resize: none;
+        }
+
+        .options-group {
+            margin: 10px 0;
+            font-size: 1em;
+        }
+        
+        .options-group label {
+            margin-right: 15px;
+        }
+
+        .form-buttons input {
+            padding: 5px 15px;
+            margin-right: 5px;
+            cursor: pointer;
+            border: none;
+            color: white;
+            font-weight: normal;
+        }
+
+        .form-buttons .submit-btn {
+            background-color: #4CAF50;
+        }
+
+        .form-buttons .cancel-btn {
+            background-color: #888;
+        }
+        
+        .switch-button {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .switch-button button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        footer {
+            text-align: left;
+            margin-top: 20px;
+            font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo-box">&lt;HTML&gt;</div>
+        <h1 class="main-title">Web Course Institute</h1>
+    </header>
+
+    <div class="content-area">
+        <p>Welcome to the Web Course Institute, where we offer a variety of specialized courses.</p>
+
+        <strong>Available Courses:</strong>
+
+        <table border="0">
+            <thead>
+              <tr>
+                <th>Sequence</th>
+                <th>Course Name</th>
+                <th>Instructor</th>
+                <th>The platform</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Web Development</td>
+                <td>Mr. Mohammed</td>
+                <td><a href="https://web.telegram.org/a/"> Telegram
+<img src="Telegram.jpg" height="15" width="15" </a></td>
+                <td>10:00 AM</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Data Analysis</td>
+                <td>Ms. Sarah</td>
+                <td><a href="https://www.zoom.com">Zoom 
+<img src="zoom.jpg" height="15" width="15" </a></td>
+                <td>1:30 PM</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Information Security</td>
+                <td>Mr. Ali</td>
+                <td><a href="https://meet.google.com/landing">Meet
+<img src="meet.jpg" height="15" width="15" 
+</a></td>
+                <td>3:45 PM</td>
+              </tr>
+            </tbody>
+        </table>
+
+        <div class="inquiry-section">
+            <strong>Course Inquiry</strong>
+            <form>
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input id="studentName" name="studentName" type="text" />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" />
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" name="phone" type="tel" />
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input id="address" name="address" type="text" />
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input id="dob" name="dob" type="text" placeholder="yyyy-mm-dd"/>
+                </div>
+
+                <div class="options-group">
+                    <strong>Gender</strong>
+                    <input type="radio" name="gender" value="male" id="male" checked />
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" value="female" id="female" />
+                    <label for="female">Female</label>
+                </div>
+                
+                <div class="options-group">
+                    <strong>Academic Level</strong>
+                    <input type="checkbox" name="level" value="bachelor" id="bachelor" />
+                    <label for="bachelor">Bachelor</label>
+                    <input type="checkbox" name="level" value="master" id="master" />
+                    <label for="master">Master</label>
+                    <input type="checkbox" name="level" value="phd" id="phd" />
+                    <label for="phd">PhD</label>
+                </div>
+                
+                <div class="form-group">
+                    <label for="major">University Major</label>
+                    <select id="major" name="major">
+                        <option selected>Cyber Security</option>
+                        <option>Computer Science</option>
+                        <option>Information Systems</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group" style="align-items: flex-start;">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="2" placeholder="Your inquiry..."></textarea>
+                </div>
+                
+                <div class="form-buttons" style="margin-left: 120px; padding-top: 10px;">
+                    <input type="submit" value="Submit" class="submit-btn">
+                    <input type="reset" value="Cancel" class="cancel-btn">
+                </div>
+            </form>
+        </div>
+        
+        <p style="font-size: 0.9em;">For inquiries, <a href="mailto:yara7samo@gmail.com" style="color: blue;">click here</a></p>
+    </div>
+    
+    <div class="switch-button">
+        <button>Switch to Arabic</button>
+    </div>
+
+    <footer>
+        © 2025 Web Course Institute. All rights reserved.
+    </footer>
+</div>
+
+</body>
+</html>
